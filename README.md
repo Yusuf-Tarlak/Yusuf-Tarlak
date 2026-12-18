@@ -47,12 +47,6 @@ Fonksiyon çizen masaüstü grafik hesap makinesi. Kökleri ve ekstremumları bu
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/Yusuf-Tarlak/Oyun-Salonum"><img src="assets/cards/oyunsalonu.png" alt="Oyun Salonu"></a>
-<h3>Oyun Salonu</h3>
-PIAV çatısı altında geliştirdiğim çok oyunculu web oyun platformu. 9 oyun, arkadaş sistemi ve tarayıcıdan tarayıcıya P2P bağlantıyla birlikte oynama.
-<br><br><sub>JavaScript · Firebase · PeerJS · <a href="https://github.com/Yusuf-Tarlak/Oyun-Salonum">GitHub</a></sub>
-</td>
-<td width="50%" valign="top">
 <a href="https://github.com/Yusuf-Tarlak/KlavyeKamp"><img src="assets/cards/klavyekamp.png" alt="KlavyeKamp"></a>
 <h3>KlavyeKamp</h3>
 Türkçe on parmak klavye eğitmeni. 160 resmi sınav metniyle hazırlanmış bir zabıt kâtibi sınavı simülatörü de içeriyor.
