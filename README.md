@@ -19,13 +19,13 @@ Bilgisayar Mühendisliği öğrencisiyim ve PIAV Studio'da geliştirici olarak �
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/Yusuf-Tarlak/Ambar"><img src="assets/cards/ambar.svg" alt="Ambar"></a>
+<a href="https://github.com/Yusuf-Tarlak/Ambar"><img src="assets/cards/ambar.png" alt="Ambar"></a>
 <h3>Ambar</h3>
 C11 ile sıfırdan yazdığım küçük bir SQL veritabanı motoru. Yanında sorguları çalıştırıp tabloları görebileceğin yerel bir Win32 arayüzü (Ambar Studio) var. Hiçbir bağımlılığı yok.
 <br><br><sub>C11 · Win32 · <a href="https://github.com/Yusuf-Tarlak/Ambar">GitHub</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/Yusuf-Tarlak/Wattch"><img src="assets/cards/wattch.svg" alt="Wattch"></a>
+<a href="https://github.com/Yusuf-Tarlak/Wattch"><img src="assets/cards/wattch.png" alt="Wattch"></a>
 <h3>Wattch</h3>
 Saf C ile yazılmış hafif bir Windows sistem ve güç monitörü. CPU grafikleri, yük ısı haritası, enerji maliyeti hesabı ve ağ, disk, GPU takibi.
 <br><br><sub>C · Win32 · GDI · <a href="https://github.com/Yusuf-Tarlak/Wattch">GitHub</a></sub>
@@ -33,13 +33,13 @@ Saf C ile yazılmış hafif bir Windows sistem ve güç monitörü. CPU grafikle
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://kankardesim.org.tr/#home"><img src="assets/cards/kankardesim.svg" alt="Kan Kardeşim"></a>
+<a href="https://kankardesim.org.tr/#home"><img src="assets/cards/kankardesim.png" alt="Kan Kardeşim"></a>
 <h3>Kan Kardeşim</h3>
 Acil kan ihtiyacı olanlarla gönüllü bağışçıları buluşturan sosyal sorumluluk platformu. Elif Feyza Güneş'le birlikte yürütüyoruz.
 <br><br><sub>Vite · Firebase · <a href="https://kankardesim.org.tr/#home">kankardesim.org.tr</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/Yusuf-Tarlak/FunctionLab"><img src="assets/cards/functionlab.svg" alt="FunctionLab"></a>
+<a href="https://github.com/Yusuf-Tarlak/FunctionLab"><img src="assets/cards/functionlab.png" alt="FunctionLab"></a>
 <h3>FunctionLab</h3>
 Fonksiyon çizen masaüstü grafik hesap makinesi. Kökleri ve ekstremumları buluyor, grafikleri sese çeviriyor. İfadeleri güvenli bir AST değerlendiricisiyle hesaplıyor.
 <br><br><sub>Python · Tkinter · <a href="https://github.com/Yusuf-Tarlak/FunctionLab">GitHub</a></sub>
@@ -47,13 +47,13 @@ Fonksiyon çizen masaüstü grafik hesap makinesi. Kökleri ve ekstremumları bu
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/Yusuf-Tarlak/Oyun-Salonum"><img src="assets/cards/oyunsalonu.svg" alt="Oyun Salonu"></a>
+<a href="https://github.com/Yusuf-Tarlak/Oyun-Salonum"><img src="assets/cards/oyunsalonu.png" alt="Oyun Salonu"></a>
 <h3>Oyun Salonu</h3>
 PIAV çatısı altında geliştirdiğim çok oyunculu web oyun platformu. 9 oyun, arkadaş sistemi ve tarayıcıdan tarayıcıya P2P bağlantıyla birlikte oynama.
 <br><br><sub>JavaScript · Firebase · PeerJS · <a href="https://github.com/Yusuf-Tarlak/Oyun-Salonum">GitHub</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/Yusuf-Tarlak/KlavyeKamp"><img src="assets/cards/klavyekamp.svg" alt="KlavyeKamp"></a>
+<a href="https://github.com/Yusuf-Tarlak/KlavyeKamp"><img src="assets/cards/klavyekamp.png" alt="KlavyeKamp"></a>
 <h3>KlavyeKamp</h3>
 Türkçe on parmak klavye eğitmeni. 160 resmi sınav metniyle hazırlanmış bir zabıt kâtibi sınavı simülatörü de içeriyor.
 <br><br><sub>Python · Tkinter · <a href="https://github.com/Yusuf-Tarlak/KlavyeKamp">GitHub</a></sub>
