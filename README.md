@@ -52,12 +52,17 @@ Fonksiyon çizen masaüstü grafik hesap makinesi. Kökleri ve ekstremumları bu
 Türkçe on parmak klavye eğitmeni. 160 resmi sınav metniyle hazırlanmış bir zabıt kâtibi sınavı simülatörü de içeriyor.
 <br><br><sub>Python · Tkinter · <a href="https://github.com/Yusuf-Tarlak/KlavyeKamp">GitHub</a></sub>
 </td>
+<td width="50%" valign="top">
+<a href="https://github.com/Yusuf-Tarlak/wholocks"><img src="assets/cards/wholocks.png" alt="wholocks"></a>
+<h3>wholocks</h3>
+Windows'ta bir dosyayı hangi işlemin kilitlediğini bulan, istersen o işlemi kapatan araç. Komut satırı ve sürükle bırak arayüzü var; betikler için JSON çıktısı verebiliyor.
+<br><br><sub>C · Win32 · Restart Manager · <a href="https://github.com/Yusuf-Tarlak/wholocks">GitHub</a></sub>
+</td>
 </tr>
 </table>
 
 ### Diğerleri
 
-- [wholocks](https://github.com/Yusuf-Tarlak/wholocks): Windows'ta bir dosyayı hangi işlemin kilitlediğini bulup istersen kapatan araç (CLI + sürükle bırak arayüz)
 - [VoltGuard](https://github.com/Yusuf-Tarlak/VoltGuard): Windows dizüstüleri için çevrimdışı pil izleme ve koruma aracı, 6 dil
 - [ShutEye](https://github.com/Yusuf-Tarlak/ShutEye): bilgisayarı seçtiğin saatte kapatan, yeniden başlatan ya da uyutan küçük araç, 12 dil
 - [PhasmoSaveEditor](https://github.com/Yusuf-Tarlak/PhasmoSaveEditor): kaybolan Phasmophobia ilerlemesini geri almak için iki dilli kayıt düzenleyici
