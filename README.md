@@ -82,7 +82,6 @@ Windows'ta bir dosyayı hangi işlemin kilitlediğini bulan, istersen o işlemi 
 | [VoltGuard](https://github.com/Yusuf-Tarlak/VoltGuard) | Windows dizüstüleri için çevrimdışı pil izleme ve koruma aracı, 6 dil | Python |
 | [ShutEye](https://github.com/Yusuf-Tarlak/ShutEye) | Bilgisayarı seçtiğin saatte kapatan, yeniden başlatan ya da uyutan küçük araç, 12 dil | Python |
 | [PhasmoSaveEditor](https://github.com/Yusuf-Tarlak/PhasmoSaveEditor) | Kaybolan Phasmophobia ilerlemesini geri almak için iki dilli kayıt düzenleyici | Python |
-| [PDF Maker](https://github.com/Yusuf-Tarlak/PDF-maker) | Tarayıcıda çalışan PDF oluşturma aracı | HTML · JavaScript |
 | [AmiralBatti](https://github.com/Yusuf-Tarlak/AmiralBatti) | Tarayıcıda amiral battı oyunu | HTML · JavaScript |
 
 <br>
