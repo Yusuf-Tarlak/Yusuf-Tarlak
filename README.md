@@ -1,10 +1,10 @@
 <div align="center">
 
-<img alt="Yusuf Tarlak · Bilgisayar Mühendisliği · PIAV Studio" src="assets/banner.png" width="100%">
+<img alt="Yusuf Tarlak" src="assets/header.svg" width="760">
 
-<br><br>
+<br>
 
-<a href="https://www.linkedin.com/in/yusuf-tarlak/"><img src="https://img.shields.io/badge/LinkedIn-5E8C9A?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a> <a href="mailto:piavstudioo@gmail.com"><img src="https://img.shields.io/badge/E--posta-7FA38A?style=for-the-badge&logo=gmail&logoColor=white" alt="E-posta"></a> <a href="https://piav.com.tr/"><img src="https://img.shields.io/badge/PIAV_Studio-8A86B0?style=for-the-badge" alt="PIAV Studio"></a> <a href="https://www.instagram.com/piavstudio/"><img src="https://img.shields.io/badge/Instagram-B5916A?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
+<a href="https://www.linkedin.com/in/yusuf-tarlak/"><img src="https://img.shields.io/badge/LinkedIn-5E8C9A?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a> <a href="mailto:piavstudioo@gmail.com"><img src="https://img.shields.io/badge/E--posta-7FA38A?style=flat&logo=gmail&logoColor=white" alt="E-posta"></a> <a href="https://piav.com.tr/"><img src="https://img.shields.io/badge/PIAV_Studio-8A86B0?style=flat" alt="PIAV Studio"></a> <a href="https://www.instagram.com/piavstudio/"><img src="https://img.shields.io/badge/Instagram-B5916A?style=flat&logo=instagram&logoColor=white" alt="Instagram"></a>
 
 </div>
 
