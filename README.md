@@ -92,7 +92,7 @@ Fonksiyon çizen masaüstü grafik hesap makinesi. Kökleri ve ekstremumları bu
 <a href="https://raw.githubusercontent.com/Yusuf-Tarlak/FunctionLab/main/assets/screenshots/08-spiral-g.png"><img src="https://raw.githubusercontent.com/Yusuf-Tarlak/FunctionLab/main/assets/screenshots/08-spiral-g.png" width="100%" alt="FunctionLab ekran görüntüsü"></a>
 </details>
 </td>
-<td width="56%" valign="top"><a href="https://github.com/Yusuf-Tarlak/FunctionLab"><img src="assets/cards/functionlab.png" alt="FunctionLab"></a></td>
+<td width="56%" valign="top"><a href="https://github.com/Yusuf-Tarlak/FunctionLab"><img src="assets/cards/functionlab.gif" alt="FunctionLab ekran kaydı"></a></td>
 </tr>
 </table>
 
